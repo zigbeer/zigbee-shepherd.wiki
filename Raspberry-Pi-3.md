@@ -19,4 +19,4 @@ $ npm -v
 ```
 
 ### 2. Create a folder and install the `zigbee-shepherd` module
-* Refer to [2. How to use zigbee shepherd](https://github.com/zigbeer/zigbee-shepherd/wiki/2.-How-to-use-zigbee-shepherd)
+* Refer to [**How to use zigbee shepherd**](https://github.com/zigbeer/zigbee-shepherd/wiki/2.-How-to-use-zigbee-shepherd)
