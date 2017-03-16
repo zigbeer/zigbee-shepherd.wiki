@@ -41,7 +41,7 @@
     * [.report()](#API_report)
     * [.dump()](#API_dump)
 
-**Tutorial**  
+**[[Tutorial | Tutorial]]**  
 * [Hardware](#Hardware)
 * [How to use zigbee-shepherd?](#Usage)
 * [A simple application](#SimpleApp)
