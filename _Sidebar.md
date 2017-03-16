@@ -22,11 +22,11 @@
     * ['error'](#EVT_error)
     * ['permitJoining'](#EVT_permit)
     * ['ind'](#EVT_ind)
-        - [devIncoming](https://github.com/zigbeer/zigbee-shepherd#devincoming)
-        - [devLeaving](https://github.com/zigbeer/zigbee-shepherd#devleaving)
-        - [devChange](https://github.com/zigbeer/zigbee-shepherd#devchange)
-        - [devStatus](https://github.com/zigbeer/zigbee-shepherd#devstatus)
-        - [attReport](https://github.com/zigbeer/zigbee-shepherd#attreport)
+        - [[devIncoming | Home#devincoming]]
+        - [[devLeaving | Home#devleaving]]
+        - [[devChange | Home#devchange]]
+        - [[devStatus | Home#devstatus]]
+        - [[attReport | Home#attreport]]
 
 **[Endpoint Class](#EndpointClass)**
 * APIs
@@ -45,7 +45,7 @@
 * [Debug Messages](#Debug)
 
 **[[Tutorial | Tutorial]]**  
-* [Hardware](#Hardware)
-* [How to use zigbee-shepherd?](#Usage)
-* [A simple application](#SimpleApp)
-* [Installing Node.js on a Raspberry Pi 3](#Rasp3)
+* [[Hardware| Tutorial#Hardware]]
+* [[How to use zigbee-shepherd?| Tutorial#Usage]]
+* [[A simple application| Tutorial#SimpleApp]]
+* [[Installing Node.js on a Raspberry Pi 3| Tutorial#Rasp3]]
