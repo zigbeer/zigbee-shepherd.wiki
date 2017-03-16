@@ -788,7 +788,7 @@ The shorthand to read a single attribute.
 **Arguments:**  
 
 1. `cId` (_String_ | _Number_): [Cluster id](https://github.com/zigbeer/zcl-id/wiki#Table).  
-2. `attrId` (_Object_ | _Array_): [Attribute id](https://github.com/zigbeer/zcl-id/blob/master/definitions/cluster_defs.json) of which attribute you like to read.  
+2. `attrId` (_String_ | _Number_): [Attribute id](https://github.com/zigbeer/zcl-id/blob/master/definitions/cluster_defs.json) of which attribute you like to read.  
 3. `callback` (_Function_): `function (err, data) { }`. This `data` is the attribute value.
 
 **Returns:**  
@@ -958,4 +958,47 @@ ep.dump();
 //         }
 //     }
 // }
+```
+
+<a name="Debug"></a>
+<br />
+********************************************
+## 7. Debug Messages  
+
+Like many node.js modules do, **zigbee-shepherd** utilizes [debug](https://www.npmjs.com/package/debug) module to print out messages that may help in debugging. The namespaces include `zigbee-shepherd`, `zigbee-shepherd:init`, `zigbee-shepherd:request`, and `zigbee-shepherd:msgHdlr`. The `zigbee-shepherd:request` logs requests that shepherd sends to ZNP, and `zigbee-shepherd:msgHdlr` logs the indications that comes from endpoints.  
+
+If you like to print the debug messages, run your app.js with the DEBUG environment variable:
+
+```sh
+$ DEBUG=zigbee-shepherd* app.js          # use wildcard to print all zigbee-shepherd messages
+$ DEBUG=zigbee-shepherd:msgHdlr app.js   # if you are only interested in zigbee-shepherd:msgHdlr messages
+```
+
+Example:
+
+```sh
+jack@ubuntu:~/zigbeer/zigbee-shepherd$ DEBUG=zigbee-shepherd* node server.js
+  zigbee-shepherd:init zigbee-shepherd booting... +0ms
+  ...
+  zigbee-shepherd:init Start the ZNP as a coordinator... +1ms
+  zigbee-shepherd:request REQ --> ZDO:startupFromApp +0ms
+  zigbee-shepherd:msgHdlr IND <-- ZDO:stateChangeInd +839ms
+  zigbee-shepherd:init Now the ZNP is a coordinator. +1ms
+  zigbee-shepherd:request REQ --> SAPI:getDeviceInfo +2ms
+  zigbee-shepherd:request RSP <-- SAPI:getDeviceInfo +25ms
+  ...
+  zigbee-shepherd:request REQ --> ZDO:nodeDescReq +0ms
+  zigbee-shepherd:msgHdlr IND <-- ZDO:nodeDescRsp +28ms
+  zigbee-shepherd:request REQ --> ZDO:activeEpReq +1ms
+  zigbee-shepherd:msgHdlr IND <-- ZDO:activeEpRsp +19ms
+  zigbee-shepherd:request REQ --> ZDO:mgmtPermitJoinReq +1ms
+  zigbee-shepherd:msgHdlr IND <-- ZDO:permitJoinInd +23ms
+  zigbee-shepherd:msgHdlr IND <-- ZDO:mgmtPermitJoinRsp +0ms
+  zigbee-shepherd:init Loading devices from database done. +59ms
+  zigbee-shepherd:init zigbee-shepherd is up and ready. +1ms
+  ...
+  zigbee-shepherd:request REQ --> AF:dataRequest, transId: 1 +12ms
+  zigbee-shepherd:request RSP <-- AF:dataRequest, status: 0 +20ms
+  zigbee-shepherd:msgHdlr IND <-- AF:dataConfirm, transId: 1 +24ms
+  zigbee-shepherd:msgHdlr IND <-- AF:incomingMsg, transId: 0 +40ms
 ```
