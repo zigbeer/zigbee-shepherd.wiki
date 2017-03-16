@@ -41,11 +41,11 @@
     * [.report()](#API_report)
     * [.dump()](#API_dump)
 
+**Appendix**  
+* [Debug Messages](#Debug)
+
 **[[Tutorial | Tutorial]]**  
 * [Hardware](#Hardware)
 * [How to use zigbee-shepherd?](#Usage)
 * [A simple application](#SimpleApp)
 * [Installing Node.js on a Raspberry Pi 3](#Rasp3)
-
-**Appendix**  
-* [Debug Messages](#Debug)
