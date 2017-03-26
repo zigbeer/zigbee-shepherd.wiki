@@ -502,6 +502,38 @@ shepherd.remove('0x00124b0001ce4beb', { reJoin: false },function (err) {
 });
 ```
 
+<a name="API_acceptDevIncoming"></a>
+<br />
+********************************************
+### .acceptDevIncoming(devInfo, callback)
+Accept or reject the device join the network. Overridable.  
+
+**Arguments:**  
+
+1. `devInfo` (_Object_): An object that contains the ieee address and endpoints of the device.  
+
+| Property  | Type     | Description                        |  
+|-----------|----------|------------------------------------|  
+| ieeeAddr  | String   | Ieee address of the device.        |  
+| endpoints | Object[] | An array of the endpoint instance. |  
+
+2. `callback` (_Function_): `function (err, accepted) {}`, the callback you should call and pass the `accepted` (_Boolean_) to it.
+
+**Returns:**  
+
+* _none_  
+
+**Examples:**  
+
+```js
+shepherd.acceptDevIncoming = function (devInfo, callback) {
+    if (devInfo.ieeeAddr === '0x00124b0001ce4beb')
+        callback(null, false);
+    else
+        callback(null, true);
+};
+```
+
 <a name="EVT_ready"></a>
 <br />
 ********************************************
