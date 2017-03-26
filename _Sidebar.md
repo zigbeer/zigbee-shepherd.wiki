@@ -17,6 +17,7 @@
     * [.find()](#API_find)
     * [.lqi()](#API_lqi)
     * [.remove()](#API_remove)
+    * [.acceptDevIncoming()](#API_acceptDevIncoming)
 * Events
     * ['ready'](#EVT_ready)
     * ['error'](#EVT_error)
