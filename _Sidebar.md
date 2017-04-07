@@ -1,5 +1,6 @@
 **[Overview](#Overview)**  
 * [Installation](#Installation)  
+* [Supported Devices](#SupportedDevices)  
 * [Usage](#Usage)  
 
 **[Major Classes](#Major)**  
