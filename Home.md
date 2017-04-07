@@ -63,6 +63,9 @@ Let's do something fun with ZigBee! I hope you enjoy it!
     - [Meter Plug](https://www.asus.com/tw/Internet-of-Things/ASUS-SmartHome-Meter-Plug-MW100/)
     - [Temperature/Humidity Sensor](https://www.asus.com/tw/Internet-of-Things/ASUS-SmartHome-Temperature-Humidity-Sensor-TS101/overview/)
 
+* Heiman
+    - [Smart Sensors](http://www.heimantech.com/product/intelligentinfrareddetector.html)
+
 * Philips
     - [Philips Hue Go](http://www2.meethue.com/en-us/productdetail/philips-hue-go)
 
