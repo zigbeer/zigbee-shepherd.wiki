@@ -38,43 +38,7 @@ Let's do something fun with ZigBee! I hope you enjoy it!
 ********************************************
 ## 3. Supported Devices  
 
-* Centralite
-    - [3-Series Smart Outlet ](https://www.centralite.com/products/smart-outlet)
-    - [3-Series Water Sensor](https://www.centralite.com/products/water-sensor)
-    - [3-Series Micro Door Sensor](https://www.centralite.com/products/micro-door-sensor)
-    - [3-Series Temp & Humidity Sensor](https://www.centralite.com/products/temp-and-humidity-sensor)
-
-* Climax
-    - [Siren(SRAC-23ZBS)](http://www.climax.com.tw/srac23zb-zb.php)
-    - [Heat Detector(HD-9ZBS)](http://www.climax.com.tw/hd9zb-zb.php)
-    - [Water Sensor(WLS-15ZBS)](http://www.climax.com.tw/ws15zb-zb.php)
-    - [Motion Sensor(IRP-9ZBSSL)](http://www.climax.com.tw/ir9zb.php)
-    - [Smoke Detector(SD-8SCZBS)](http://www.climax.com.tw/sd8sczb-zb.php)
-    - [Shock & Glassbreak Sensor(SVGS-1ZBS)](http://www.climax.com.tw/svgs-1zbs-zb.php)
-
-* netvox
-    - [Socket(Z816B)](http://www.netvox.com.tw/z816bfgh.html)
-    - [Smoke Detector(ZA02E)](http://www.netvox.com.tw/za02abcdef.html)
-    - [Motion Detector(ZB11A1)](http://www.netvox.com.tw/zb11a.html)
-    - [Dimmable LED Bulb(ZC07)](http://www.netvox.com.tw/zc07.html)
-    - [IAS Warning Device(Z602A)](http://www.netvox.com.tw/z602a.html)
-
-* ASUS
-    - [Meter Plug](https://www.asus.com/tw/Internet-of-Things/ASUS-SmartHome-Meter-Plug-MW100/)
-    - [Temperature/Humidity Sensor](https://www.asus.com/tw/Internet-of-Things/ASUS-SmartHome-Temperature-Humidity-Sensor-TS101/overview/)
-
-* Heiman
-    - [Smart Sensors](http://www.heimantech.com/product/intelligentinfrareddetector.html)
-
-* Philips
-    - [Philips Hue Go](http://www2.meethue.com/en-us/productdetail/philips-hue-go)
-
-* GE
-    - [Link Light Bulb(A19)](http://www.gelinkbulbs.com/)
-
-* OSRAM
-    - [LIGHTIFY Classic A60](https://www.osram.com/osram_com/tools-and-services/tools/lightify---smart-connected-light/lightify-for-home---what-is-light-to-you/lightify-products/lightify-classic-a60-tunable-white/index.jsp)
-
+Please visit the [Supported Device List](https://github.com/zigbeer/zigbee-shepherd/wiki/Supported-Devices)
 
 <a name="Usage"></a>
 <br />
