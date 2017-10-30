@@ -1,36 +1,36 @@
 **[Overview](Home#Overview)**  
-* [Installation](#Installation)  
-* [Supported Devices](#SupportedDevices)  
-* [Usage](#Usage)  
+* [Installation](Home#Installation)  
+* [Supported Devices](Home#SupportedDevices)  
+* [Usage](Home#Usage)  
 
-**[Major Classes](#Major)**  
+**[Major Classes](Home#Major)**  
 
-**[ZShepherd Class](#ZShepherdClass)**  
+**[ZShepherd Class](Home#ZShepherdClass)**  
 * APIs
-    * [new ZShepherd()](#API_ZShepherd)
-    * [.start()](#API_start)
-    * [.stop()](#API_stop)
-    * [.reset()](#API_reset)
-    * [.permitJoin()](#API_permitJoin)
-    * [.info()](#API_info)
-    * [.mount()](#API_mount)
-    * [.list()](#API_list)
-    * [.find()](#API_find)
-    * [.lqi()](#API_lqi)
-    * [.remove()](#API_remove)
-    * [.acceptDevIncoming()](#API_acceptDevIncoming)
+    * [new ZShepherd()](Home#API_ZShepherd)
+    * [.start()](Home#API_start)
+    * [.stop()](Home#API_stop)
+    * [.reset()](Home#API_reset)
+    * [.permitJoin()](Home#API_permitJoin)
+    * [.info()](Home#API_info)
+    * [.mount()](Home#API_mount)
+    * [.list()](Home#API_list)
+    * [.find()](Home#API_find)
+    * [.lqi()](Home#API_lqi)
+    * [.remove()](Home#API_remove)
+    * [.acceptDevIncoming()](Home#API_acceptDevIncoming)
 * Events
-    * ['ready'](#EVT_ready)
-    * ['error'](#EVT_error)
-    * ['permitJoining'](#EVT_permit)
-    * ['ind'](#EVT_ind)
+    * ['ready'](Home#EVT_ready)
+    * ['error'](Home#EVT_error)
+    * ['permitJoining'](Home#EVT_permit)
+    * ['ind'](Home#EVT_ind)
         - [[devIncoming | Home#devincoming]]
         - [[devLeaving | Home#devleaving]]
         - [[devChange | Home#devchange]]
         - [[devStatus | Home#devstatus]]
         - [[attReport | Home#attreport]]
 
-**[Endpoint Class](#EndpointClass)**
+**[Endpoint Class](Home#EndpointClass)**
 * APIs
     * [.getSimpleDesc()](#API_getSimpleDesc)
     * [.getIeeeAddr()](#API_getIeeeAddr)
