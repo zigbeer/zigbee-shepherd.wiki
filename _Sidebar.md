@@ -32,19 +32,19 @@
 
 **[Endpoint Class](Home#EndpointClass)**
 * APIs
-    * [.getSimpleDesc()](#API_getSimpleDesc)
-    * [.getIeeeAddr()](#API_getIeeeAddr)
-    * [.getNwkAddr()](#API_getNwkAddr)
-    * [.foundation()](#API_foundation)
-    * [.functional()](#API_functional)
-    * [.read()](#API_read)
-    * [.bind()](#API_bind)
-    * [.unbind()](#API_unbind)
-    * [.report()](#API_report)
-    * [.dump()](#API_dump)
+    * [.getSimpleDesc()](Home#API_getSimpleDesc)
+    * [.getIeeeAddr()](Home#API_getIeeeAddr)
+    * [.getNwkAddr()](Home#API_getNwkAddr)
+    * [.foundation()](Home#API_foundation)
+    * [.functional()](Home#API_functional)
+    * [.read()](Home#API_read)
+    * [.bind()](Home#API_bind)
+    * [.unbind()](Home#API_unbind)
+    * [.report()](Home#API_report)
+    * [.dump()](Home#API_dump)
 
 **Appendix**  
-* [Debug Messages](#Debug)
+* [Debug Messages](Home#Debug)
 
 **[[Tutorial | Tutorial]]**  
 * [[Hardware| Tutorial#Hardware]]
