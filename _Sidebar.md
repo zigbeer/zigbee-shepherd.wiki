@@ -1,4 +1,4 @@
-**[Overview](#Overview)**  
+**[Overview](Home#Overview)**  
 * [Installation](#Installation)  
 * [Supported Devices](#SupportedDevices)  
 * [Usage](#Usage)  
