@@ -843,6 +843,32 @@ ep.read('genBasic', 'manufacturerName', function (err, data) {
 });
 ```
 
+<a name="API_write"></a>
+<br />
+********************************************
+### .write(cId, attrId, data, callback)
+The shorthand to write a single attribute.  
+
+**Arguments:**  
+
+1. `cId` (_String_ | _Number_): [Cluster id](https://github.com/zigbeer/zcl-id/wiki#Table).  
+2. `attrId` (_String_ | _Number_): [Attribute id](https://github.com/zigbeer/zcl-id/blob/master/definitions/cluster_defs.json) of which attribute you like to read.  
+3. `data` (_String_ | _Number_): Depends on the type of [attribute](https://github.com/zigbeer/zcl-id/blob/master/definitions/cluster_defs.json).
+4. `callback` (_Function_): `function (err, data) { }`. This `data` is the attribute value.
+
+**Returns:**  
+
+* (_Promise_): promise  
+
+**Examples:**  
+
+```js
+ep.write('genBasic', 'locationDesc', 'office', function (err, data) {
+    if (!err)
+        console.log(data);    // 'office'
+});
+```
+
 <a name="API_bind"></a>
 <br />
 ********************************************
