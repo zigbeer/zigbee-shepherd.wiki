@@ -38,6 +38,7 @@
     * [.foundation()](Home#API_foundation)
     * [.functional()](Home#API_functional)
     * [.read()](Home#API_read)
+    * [.write()](Home#API_write)
     * [.bind()](Home#API_bind)
     * [.unbind()](Home#API_unbind)
     * [.report()](Home#API_report)
